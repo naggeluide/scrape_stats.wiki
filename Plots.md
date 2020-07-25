@@ -6,7 +6,7 @@ In ipython:
 
 Examples (based on my own stats because I'm too lazy to make up fake data right now):
 
-`xls_file = 'my_xls_file.xlsx`
+`xls_file = 'my_xls_file.xlsx'`
 
 `all_stats_plot_work(xls_file, 'your name upon my gravestone')`
 
