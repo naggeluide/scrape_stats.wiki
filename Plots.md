@@ -1,4 +1,4 @@
-So far the only plot function is in plot_stats_basic.py .
+So far the only plot function is in plot_stats_basic.py, along with a wordcloud generator.
 
 In ipython:
 
@@ -29,3 +29,19 @@ To get around this, each special character is exchanged with a - in scrape_stats
 [[https://github.com/naggeluide/scrape_stats/blob/master/dabiex.png|alt=dabiex]]
 
 Options enabled here are: show number of subscriptions, show word count (automatically divided by 1000), change the factor by which hits are divided by for plotting from default 10 to 20. 
+
+**Generating word cloud from metadata:**
+
+`wordcloud()`
+
+default makes a word cloud with all Additional Tags for all fandoms
+
+Per fandom:
+
+`wordcloud(fandom='Avatar: The Last Airbender')`
+
+It should accept unicode, so if you have a fandom name in non-Roman characters and a keyboard that can input that it might still work. Any part of the fandom name works, although use more than a few words to avoid duplicates (ie don't type 'The' unless you really only have one fandom name with that word in it). Abbreviations don't unless they're included in the AO3 fandom name itself. 
+
+Character word cloud, ratings cloud, category etc:
+
+`wordcloud(field='Characters')`
