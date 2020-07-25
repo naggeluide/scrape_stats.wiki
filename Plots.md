@@ -36,12 +36,18 @@ Options enabled here are: show number of subscriptions, show word count (automat
 
 default makes a word cloud with all Additional Tags for all fandoms
 
+[[https://github.com/naggeluide/scrape_stats/blob/master/default.png|alt=default]]
+
 Per fandom:
 
 `wordcloud(fandom='Avatar: The Last Airbender')`
 
 It should accept unicode, so if you have a fandom name in non-Roman characters and a keyboard that can input that it might still work. Any part of the fandom name works, although use more than a few words to avoid duplicates (ie don't type 'The' unless you really only have one fandom name with that word in it). Abbreviations don't unless they're included in the AO3 fandom name itself. 
 
+[[https://github.com/naggeluide/scrape_stats/blob/master/tagcloud.png|alt=tagcloud]]
+
 Character word cloud, ratings cloud, category etc:
 
-`wordcloud(field='Characters')`
+`wordcloud(field='Characters', fandom='Avatar')`
+
+[[https://github.com/naggeluide/scrape_stats/blob/master/charcloud.png|alt=charcloud]]
